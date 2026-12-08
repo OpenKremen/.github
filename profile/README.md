@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logos/openkremen-text.png" width="560">
+  <img src="../logos/openkremen-text.png" width="560">
   <br />
   <span>Для кременчужан - від кременчужан!</span>
 </div>
